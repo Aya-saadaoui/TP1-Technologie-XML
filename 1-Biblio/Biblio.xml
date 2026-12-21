@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblio SYSTEM "Biblio.dtd">
+<biblio>
+    <etudiant code="E1" nom="Jadi" prenom="Salma" age="23">
+        <livre id="L1" titre="Java" dateEmprunt="2026-10-05" rendu="oui"/>
+        <livre id="L2" titre="Python" dateEmprunt="2026-11-12" rendu="non"/>
+    </etudiant>
+    <etudiant code="E2" nom="Ali" prenom="Youssef" age="24">
+        <livre id="L3" titre="Big Data" dateEmprunt="2026-11-20" rendu="non"/>
+        <livre id="L1" titre="Java" dateEmprunt="2026-12-01" rendu="oui"/>
+    </etudiant>
+</biblio>
