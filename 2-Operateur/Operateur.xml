@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE operateur SYSTEM "operateur.dtd">
+<operateur>
+   <client code="C1" nom="Karim">
+      <abonnement numero="101" dateAb="2026-01-10" type="GSM">
+         <facture num="501" dateFact="2026-02-10" montant="250" reglee="OUI"/>
+         <facture num="502" dateFact="2026-03-10" montant="300" reglee="OUI"/>
+         <facture num="503" dateFact="2026-04-10" montant="450" reglee="NON"/>
+      </abonnement>
+      <abonnement numero="102" dateAb="2026-03-15" type="FO">
+         <facture num="504" dateFact="2026-04-15" montant="400" reglee="OUI"/>
+         <facture num="505" dateFact="2026-05-15" montant="400" reglee="OUI"/>
+      </abonnement>
+   </client>
+   <client code="C2" nom="Nadia">
+      <abonnement numero="201" dateAb="2026-02-05" type="FIXE">
+         <facture num="601" dateFact="2026-03-05" montant="150" reglee="OUI"/>
+         <facture num="602" dateFact="2026-04-05" montant="250" reglee="NON"/>
+         <facture num="605" dateFact="2026-05-05" montant="200" reglee="OUI"/>
+      </abonnement>
+      <abonnement numero="202" dateAb="2026-04-20" type="FO">
+         <facture num="603" dateFact="2026-05-20" montant="500" reglee="OUI"/>
+         <facture num="604" dateFact="2026-06-20" montant="300" reglee="OUI"/>
+      </abonnement>
+   </client>
+</operateur>
